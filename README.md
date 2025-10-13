@@ -145,31 +145,31 @@ inverse-tone-mapping=yes		# 允许反向色调映射（将 SDR 扩展到 HDR）
 
 | Default                                                      |
 | ------------------------------------------------------------ |
-| ![Default](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-27-47-bd5dbaaa61a40bdf80fdfb089b721fad.png) |
+| ![Default](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Default.webp) |
 
 | Narrate                                                      |
 | ------------------------------------------------------------ |
-| ![Narrate](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-28-27-5f26d3145a9c9d5c60c5166c44517ea8.png) |
+| ![Narrate](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Narrate.webp) |
 
 | Notes                                                        |
 | ------------------------------------------------------------ |
-| ![Notes](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-17-295c9e29c587bd2322130a4de1d70063.png) |
+| ![Notes](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Notes.webp) |
 
 | Radio                                                        |
 | ------------------------------------------------------------ |
-| ![Radio](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-52-2001ccf30efbb0be2875c9f2401ee31b.png) |
+| ![Radio](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Radio.webp) |
 
 | Race                                                         |
 | ------------------------------------------------------------ |
-| ![Race](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-12-b97096bfe31690dd01cb45654a1977f5.png) |
+| ![Race](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Race.webp) |
 
 | Others                                                       |
 | ------------------------------------------------------------ |
-| ![Others](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-57-80e4ea048039627a0d34d9df97afa616.png) |
+| ![Others](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Others.webp) |
 
 | Display                                                      |
 | ------------------------------------------------------------ |
-| ![Display](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-31-30-c3e9fa4b1b747c5cc7113ebeb0ea11c9.png) |
+| ![Display](https://github.com/Rowen-Nell/F1-CHS-Subtitle/blob/main/.IMG/Display.webp) |
 
 
 
