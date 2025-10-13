@@ -1,29 +1,46 @@
 # F1-CHS&ENG-Subtitle
 
 **本字幕仅供参考学习，禁止商用**
-
 **禁止将视频文件转发到各媒体平台**
 
 **F1: The Movie（中译：F1: 狂飙飞车）精校中英特效字幕**
-
-字幕由我个人制作 欢迎各位使用
-
-使用字幕之前，请**务必安装**字体，字体文件在Fonts文件夹中
+由我个人基于官方翻译做出大量制作
+欢迎各位使用
 
 ## 适配源
 
-字幕对 **Apple TV的HDR版** 和 **Amazon的SDR** 版均做了适配
+字幕对 **Blu-Ray** 和 **Apple TV的HDR版** 和 **Amazon的SDR版** 均做了适配
+
+基于下列视频源制作
+
+Blu-Ray版本
+
+```
+F1.The.Movie.2025.2160p.USA.UHD.Blu-ray.DV.HDR.HEVC.TrueHD.7.1.Atmos-TMT
+```
+
+```bt
+magnet:?xt=urn:btih:CE1984AC01933BFEEC1094BB27DAF436257AF3FF
+```
 
 HDR版本
 
 ```
-F1.The.Movie.2025.2160p.iT.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-BYNDR
+F1.The.Movie.2025.2160p.iT.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-BYNDR.mkv
+```
+
+```bt
+magnet:?xt=urn:btih:bd0124c06a045507fef18880edd5866d42354771&dn
 ```
 
 SDR版本
 
 ```
-F1.The.Movie.2025.2160p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-BYNDR
+F1.The.Movie.2025.2160p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-BYNDR.mkv
+```
+
+```bt
+magnet:?xt=urn:btih:bd4e60a5432076d0349648eef8cdb0d3101fcbb9&dn
 ```
 
 ## 字幕版本及如何选择
@@ -36,9 +53,19 @@ F1.The.Movie.2025.2160p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-BYNDR
 
 如果你对电影中出现的相关现实人物及背景故事非常了解 想要获得更好的沉浸体验 建议使用无注释版
 
+## 使用的字体
+
+方正粗圆_GBK，方正瘦金书_GBK，方正舒体_GBK，方正综艺_GBK，方正工业黑简体，方正黑体，方正鲁迅体简繁，方正像素24，方正行黑简体，森泽UD新黑 Gb4 B，思源黑体，字魂飞驰标题体
+
+字体下载链接：
+
+GitHub：https://github.com/Rowen-Nell/F1-CHS-Subtitle
+
+蓝奏云：https://wwpe.lanzoue.com/ixyre34yaahe
+
 ## 字幕的显示
 
-由于ass字幕并不支持HDR，所以相关字幕的颜色设置均基于**MPV播放器**将HDR视频映射为SDR后所显示的色彩，无法保证在其他播放器中也能有准确的色彩
+由于ass字幕并不支持HDR，所以相关字幕的颜色设置均基于**MPV播放器**将HDR视频映射为SDR后所显示的色彩，无法保证在其他播放器中也能有准确的颜色
 
 以下是我个人的MPV设置 以供参考
 
@@ -114,5 +141,36 @@ target-peak=auto				# 指定输出显示的测量峰值亮度为自动
 inverse-tone-mapping=yes		# 允许反向色调映射（将 SDR 扩展到 HDR）
 ```
 
+## 效果展示
 
-**本字幕由我个人制作 供参考学习，禁止商用**
+| Default                                                      |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-27-47-bd5dbaaa61a40bdf80fdfb089b721fad.png" alt="Default" /> |
+
+| Narrate                                                      |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-28-27-5f26d3145a9c9d5c60c5166c44517ea8.png" alt="Narrate" /> |
+
+| Notes                                                        |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-17-295c9e29c587bd2322130a4de1d70063.png" alt="Notes" /> |
+
+| Radio                                                        |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-52-2001ccf30efbb0be2875c9f2401ee31b.png" alt="Radio" /> |
+
+| Race                                                         |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-12-b97096bfe31690dd01cb45654a1977f5.png" alt="Race" /> |
+
+| Others                                                       |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-57-80e4ea048039627a0d34d9df97afa616.png" alt="Others" /> |
+
+| Display                                                      |
+| ------------------------------------------------------------ |
+| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-31-30-c3e9fa4b1b747c5cc7113ebeb0ea11c9.png" alt="Display" /> |
+
+
+
+**本字幕由RN个人制作 供参考学习，禁止商用**
