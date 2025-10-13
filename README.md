@@ -145,31 +145,31 @@ inverse-tone-mapping=yes		# 允许反向色调映射（将 SDR 扩展到 HDR）
 
 | Default                                                      |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-27-47-bd5dbaaa61a40bdf80fdfb089b721fad.png" alt="Default" /> |
+| ![Default](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-27-47-bd5dbaaa61a40bdf80fdfb089b721fad.png) |
 
 | Narrate                                                      |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-28-27-5f26d3145a9c9d5c60c5166c44517ea8.png" alt="Narrate" /> |
+| ![Narrate](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-28-27-5f26d3145a9c9d5c60c5166c44517ea8.png) |
 
 | Notes                                                        |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-17-295c9e29c587bd2322130a4de1d70063.png" alt="Notes" /> |
+| ![Notes](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-17-295c9e29c587bd2322130a4de1d70063.png) |
 
 | Radio                                                        |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-52-2001ccf30efbb0be2875c9f2401ee31b.png" alt="Radio" /> |
+| ![Radio](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-29-52-2001ccf30efbb0be2875c9f2401ee31b.png) |
 
 | Race                                                         |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-12-b97096bfe31690dd01cb45654a1977f5.png" alt="Race" /> |
+| ![Race](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-12-b97096bfe31690dd01cb45654a1977f5.png) |
 
 | Others                                                       |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-57-80e4ea048039627a0d34d9df97afa616.png" alt="Others" /> |
+| ![Others](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-30-57-80e4ea048039627a0d34d9df97afa616.png) |
 
 | Display                                                      |
 | ------------------------------------------------------------ |
-| <img src="https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-31-30-c3e9fa4b1b747c5cc7113ebeb0ea11c9.png" alt="Display" /> |
+| ![Display](https://typora-rn.oss-cn-beijing.aliyuncs.com/img/2025%2F10%2F13%2F13-31-30-c3e9fa4b1b747c5cc7113ebeb0ea11c9.png) |
 
 
 
