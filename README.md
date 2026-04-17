@@ -1,4 +1,4 @@
-# F1-CHS&ENG-Subtitle
+# F1 CHS&ENG Subtitle
 
 **本字幕仅供参考学习，禁止商用**
 **禁止将视频文件转发到各媒体平台**
